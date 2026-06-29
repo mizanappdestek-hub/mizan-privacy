@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mizan – Gizlilik Politikası</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #0f1117;
+      color: #e2e8f0;
+      line-height: 1.7;
+      padding: 0 16px 60px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+
+    header {
+      padding: 48px 0 32px;
+      border-bottom: 1px solid #1e2130;
+      margin-bottom: 40px;
+    }
+    .logo { font-size: 28px; font-weight: 900; color: #fff; letter-spacing: -0.5px; }
+    .logo span { color: #6ee7b7; }
+    .subtitle { font-size: 13px; color: #64748b; margin-top: 6px; }
+
+    h2 {
+      font-size: 18px; font-weight: 700; color: #fff;
+      margin: 36px 0 12px;
+      padding-left: 12px;
+      border-left: 3px solid #6ee7b7;
+    }
+    p { font-size: 14px; color: #94a3b8; margin-bottom: 12px; }
+    ul { padding-left: 20px; margin-bottom: 12px; }
+    li { font-size: 14px; color: #94a3b8; margin-bottom: 6px; }
+    strong { color: #e2e8f0; }
+
+    .badge {
+      display: inline-block;
+      background: #1e2d3d;
+      border: 1px solid #2d4a6b;
+      border-radius: 6px;
+      padding: 2px 8px;
+      font-size: 12px;
+      color: #6ee7b7;
+      font-weight: 600;
+    }
+
+    .card {
+      background: #161b27;
+      border: 1px solid #1e2130;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 16px 0;
+    }
+    .card-title { font-size: 13px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+
+    .highlight {
+      background: #0d2218;
+      border: 1px solid #1a4d36;
+      border-radius: 10px;
+      padding: 16px 20px;
+      margin: 20px 0;
+    }
+    .highlight p { color: #6ee7b7; margin: 0; font-weight: 600; }
+
+    footer {
+      margin-top: 60px;
+      padding-top: 24px;
+      border-top: 1px solid #1e2130;
+      font-size: 12px;
+      color: #475569;
+      text-align: center;
+    }
+    a { color: #6ee7b7; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="logo">⚖️ Mi<span>zan</span></div>
+    <div class="subtitle">Gizlilik Politikası · Son güncelleme: Haziran 2025</div>
+  </header>
+
+  <p>
+    Mizan uygulamasını kullandığın için teşekkürler. Bu gizlilik politikası, uygulamanın hangi verileri topladığını, bu verileri nasıl kullandığını ve haklarını açıklamaktadır. Politikayı dikkatlice okumanı öneririz.
+  </p>
+
+  <div class="highlight">
+    <p>⚖️ Kısa özet: Mizan, kişisel verilerini toplamaz, sunucuya göndermez ve üçüncü taraflarla paylaşmaz. Tüm veriler yalnızca cihazında saklanır.</p>
+  </div>
+
+  <h2>1. Hangi Verileri Kullanıyoruz?</h2>
+
+  <div class="card">
+    <div class="card-title">📍 Konum Verisi <span class="badge">Yalnızca cihazda</span></div>
+    <p>Namaz vakitlerini doğru hesaplamak için cihazının konumuna erişim istiyoruz. Bu konum verisi:</p>
+    <ul>
+      <li>Yalnızca namaz vakti hesaplamak amacıyla kullanılır.</li>
+      <li>Sunucularımıza gönderilmez.</li>
+      <li>Üçüncü taraflarla paylaşılmaz.</li>
+      <li>Cihazın dışına çıkmaz.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="card-title">💾 Uygulama İçi Veriler <span class="badge">Yalnızca cihazda</span></div>
+    <p>Uygulama, aşağıdaki verileri yalnızca cihazındaki yerel depolamada (localStorage) saklar:</p>
+    <ul>
+      <li>Namaz tamamlama kayıtları</li>
+      <li>Günlük rutin ve program bilgileri</li>
+      <li>Ruh hali kayıtları</li>
+      <li>Günlük notlar</li>
+      <li>Denge puanı ve istatistikler</li>
+      <li>Uygulama ayarları ve tercihler</li>
+    </ul>
+    <p>Bu veriler cihazından silindiğinde veya uygulama kaldırıldığında kalıcı olarak silinir.</p>
+  </div>
+
+  <div class="card">
+    <div class="card-title">🌐 Namaz Vakti API'si <span class="badge">Aladhan.com</span></div>
+    <p>
+      İlk kurulumda ve yıllık namaz takvimini güncellemek için
+      <a href="https://aladhan.com" target="_blank">Aladhan.com</a> adresinin açık API'sine bağlanılır.
+      Bu istek yalnızca enlem ve boylam koordinatlarını içerir. Ad, soyad, e-posta veya kimlik bilgisi gönderilmez.
+    </p>
+    <p>Aladhan'ın gizlilik politikasına <a href="https://aladhan.com/privacy-policy" target="_blank">buradan</a> ulaşabilirsin.</p>
+  </div>
+
+  <h2>2. Toplamadığımız Veriler</h2>
+  <p>Mizan, aşağıdaki verileri <strong>kesinlikle toplamaz:</strong></p>
+  <ul>
+    <li>Ad, soyad, e-posta adresi veya telefon numarası</li>
+    <li>Hesap veya kullanıcı profili bilgisi</li>
+    <li>Reklam tanımlayıcısı (IDFA / GAID)</li>
+    <li>Uygulama kullanım istatistikleri veya analitik verisi</li>
+    <li>Cihaz kimliği</li>
+  </ul>
+
+  <h2>3. Üçüncü Taraf Hizmetler</h2>
+  <p>
+    Mizan, <strong>reklam ağı, analitik SDK veya sosyal medya izleme aracı kullanmaz.</strong>
+    Uygulama içinde hiçbir reklam gösterilmez. Namaz vakti için kullanılan Aladhan API dışında herhangi bir üçüncü taraf servisle veri paylaşımı yapılmaz.
+  </p>
+
+  <h2>4. Bildirimler</h2>
+  <p>
+    Uygulama, namaz vakti yaklaşımı ve rutin hatırlatıcıları için yerel bildirimler gönderir.
+    Bu bildirimler tamamen cihazında üretilir ve herhangi bir sunucuyla iletişim gerektirmez.
+    Bildirimlere istediğin zaman cihaz ayarlarından izin verebilir veya iptal edebilirsin.
+  </p>
+
+  <h2>5. Veri Güvenliği</h2>
+  <p>
+    Tüm veriler cihazının yerel depolamasında tutulduğundan, verilerinin güvenliği doğrudan cihazının güvenliğine bağlıdır. Ekran kilidi ve şifre kullanmanı öneririz.
+    Mizan'ın herhangi bir sunucuya erişimi olmadığından sunucu kaynaklı veri ihlali riski sıfırdır.
+  </p>
+
+  <h2>6. Çocukların Gizliliği</h2>
+  <p>
+    Mizan, 13 yaşın altındaki çocuklardan bilerek kişisel veri toplamaz. Uygulama tüm yaş gruplarına yöneliktir ve herhangi bir kişisel veri toplamadığından bu konuda özel bir risk oluşturmamaktadır.
+  </p>
+
+  <h2>7. Politika Değişiklikleri</h2>
+  <p>
+    Bu gizlilik politikası zaman zaman güncellenebilir. Önemli değişiklikler olduğunda uygulama içinden bildirim yapılacaktır. Güncel politikaya her zaman bu sayfadan ulaşabilirsin.
+  </p>
+
+  <h2>8. İletişim</h2>
+  <p>
+    Gizlilik politikasıyla ilgili sorularını veya taleplerinizi aşağıdaki adrese iletebilirsin:
+  </p>
+  <div class="card">
+    <div class="card-title">📬 İletişim</div>
+    <p><strong>Uygulama:</strong> Mizan – Günlük Yaşam Asistanı</p>
+    <p><strong>E-posta:</strong> <a href="mailto:destek@mizanapp.com">destek@mizanapp.com</a></p>
+    <p style="margin-top:8px;font-size:12px;color:#475569;">
+      * E-posta adresini yayına almadan önce kendi iletişim adresinle güncellemeyi unutma.
+    </p>
+  </div>
+
+  <footer>
+    <p>© 2025 Mizan. Tüm hakları saklıdır.</p>
+    <p style="margin-top:6px;">Bu politika Türkiye'de geçerli olan kişisel verilerin korunmasına ilişkin mevzuata uygun şekilde hazırlanmıştır.</p>
+  </footer>
+
+</div>
+</body>
+</html>
